@@ -430,10 +430,20 @@ input:focus, textarea:focus {
   padding: 40px 20px;
   background: #f9fbff;
 }
+.address-text {
+  text-align: center;
+  font-size: 14px;
+  margin-bottom: 15px;
+  line-height: 1.6;
+}
 
 .map-container {
   max-width: 800px;
   margin: auto;
+}
+.map-frame {
+  border: 0;
+  border-radius: 12px;
 }
 
 /* FOOTER */
